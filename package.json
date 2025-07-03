@@ -1,6 +1,6 @@
 {
   "name": "health-dashboard-static",
-  "version": "0.4.4",
+  "version": "0.5.0",
   "type": "module",
   "description": "Zero-backend static status page builder from JSON probes",
   "scripts": {
